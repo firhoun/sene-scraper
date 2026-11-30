@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-23T16:02:55.854612",
-  "n_documents": 25238,
-  "n_features": 39939,
+  "timestamp": "2026-11-30T16:58:50.057228",
+  "n_documents": 25588,
+  "n_features": 40301,
   "best_params": {
-    "n_components": 6,
-    "learning_decay": 0.7150081615236725,
-    "learning_offset": 56
+    "n_components": 5,
+    "learning_decay": 0.6889079624303827,
+    "learning_offset": 44
   },
-  "best_perplexity": 6775.089148358592,
+  "best_perplexity": 6835.36631820569,
   "n_trials": 30
 }
